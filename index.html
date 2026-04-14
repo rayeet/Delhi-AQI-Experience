@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Experience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hidden Config Trigger for Admin to authorize USB Printer port -->
+  <div id="printer-config"></div>
+
+  <!-- Q1 -->
+  <div class="screen active" id="screen-1">
+    <h2 class="question-title">How many years have you lived in Delhi?</h2>
+    <div class="input-container">
+      <input type="number" id="q1-input" min="1" max="100" autofocus>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="screen" id="screen-2">
+    <h2 class="question-title">How do you usually get around the city?</h2>
+    <div class="input-container">
+      <button class="option-btn" data-v="89">My own car</button>
+      <button class="option-btn" data-v="72">Metro</button>
+      <button class="option-btn" data-v="149">Cab</button>
+      <button class="option-btn" data-v="266">Auto-rickshaw</button>
+      <button class="option-btn" data-v="200">Motorcycle</button>
+      <button class="option-btn" data-v="259">I walk mostly</button>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="screen" id="screen-3">
+    <h2 class="question-title">Where do you spend most of your day?</h2>
+    <div class="input-container">
+      <button class="option-btn" data-v="home">At home — AC on most of the time</button>
+      <button class="option-btn" data-v="office">AC office — sealed building</button>
+      <button class="option-btn" data-v="mix">Mix of indoor and outdoor</button>
+      <button class="option-btn" data-v="out">Mostly outside or on the move</button>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="screen" id="screen-4">
+    <h2 class="question-title">What is the primary air filtration in your home?</h2>
+    <div class="input-container">
+      <button class="option-btn" data-v="103">No air purifier</button>
+      <button class="option-btn" data-v="71">Budget purifier — runs a few hours</button>
+      <button class="option-btn" data-v="39">Mid-range purifier — runs most of the day</button>
+      <button class="option-btn" data-v="29">Premium HEPA — runs all day</button>
+    </div>
+  </div>
+
+  <!-- Q5 -->
+  <div class="screen" id="screen-5">
+    <h2 class="question-title">What is the primary air filtration in your workspace?</h2>
+    <div class="input-container">
+      <button class="option-btn" data-v="103">No filtration</button>
+      <button class="option-btn" data-v="71">Basic purifiers</button>
+      <button class="option-btn" data-v="39">Central air</button>
+      <button class="option-btn" data-v="39">Mid-range purifiers</button>
+      <button class="option-btn" data-v="29">Sealed premium HEPA</button>
+    </div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="screen" id="screen-6">
+    <h2 class="question-title">Who makes your day convenient?<br><span style="font-size:1.5rem;opacity:0.5;">Pick one.</span></h2>
+    <div class="input-container">
+      <button class="option-btn" data-v="delivery">Delivery rider</button>
+      <button class="option-btn" data-v="domestic">Domestic / household worker</button>
+      <button class="option-btn" data-v="security">Security guard</button>
+      <button class="option-btn" data-v="vendor">Street vendor</button>
+      <button class="option-btn" data-v="construction">Construction worker</button>
+    </div>
+  </div>
+
+  <!-- Receipt Screen -->
+  <div class="screen" id="receipt-screen">
+    <div class="receipt">
+      <div class="receipt-header">PERSONAL EXPOSURE PROFILE</div>
+      
+      <div class="receipt-section">
+        <h3>Daily Profile</h3>
+        <div class="receipt-row"><span>Home Exposure:</span><span id="r-home">0</span></div>
+        <div class="receipt-row"><span>Work Exposure:</span><span id="r-work">0</span></div>
+        <div class="receipt-row"><span>Outdoor Exposure:</span><span id="r-out">120 µg/m³</span></div>
+        <div style="border-top: 1px dotted #000; margin-top: 5px; padding-top: 5px;" class="receipt-row"><strong>Weighted Daily:</strong><strong id="r-avg">0</strong></div>
+      </div>
+
+      <div class="receipt-section">
+        <h3>Cumulative Risk</h3>
+        <div class="receipt-row"><span>Cigarette Eq/Day:</span><span id="r-cig">0</span></div>
+        <div class="receipt-row"><span>Life Expectancy Loss:</span><span id="r-life">0 yrs</span></div>
+        <div class="receipt-row"><span>Monthly Income:</span><span>Data Withheld</span></div>
+        <div class="receipt-row"><span>Health Insurance:</span><span>Comprehensive</span></div>
+      </div>
+
+      <div class="receipt-section">
+        <h3>Disease Risk Increase</h3>
+        <div class="receipt-row"><span>Heart Disease:</span><span id="r-dh">0%</span></div>
+        <div class="receipt-row"><span>Stroke:</span><span id="r-ds">0%</span></div>
+        <div class="receipt-row"><span>COPD:</span><span id="r-dc">0%</span></div>
+        <div class="receipt-row"><span>Lung Cancer:</span><span id="r-dl">0%</span></div>
+      </div>
+
+      <div class="receipt-footer">
+        Privilege Rank: TOP <span id="r-rank">1</span>%
+      </div>
+
+      <div class="green-block">
+        You are among the small minority of Delhi residents who can afford to filter their air. Your purifier, your AC car, your sealed office — these are not neutral choices. They are infrastructure that costs money most people in this city do not have.
+      </div>
+    </div>
+    
+    <div id="worker-message">Congratulations. You just contributed to reducing this person's life expectancy.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
